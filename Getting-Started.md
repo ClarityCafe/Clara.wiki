@@ -8,5 +8,23 @@ You would need the following for the bot to work properly:
 
 - Node v6.9.4 LTS or Above 
 
-- NVM (if Linux)
+- [Node Version Manager (if Linux)](https://nvm.sh)
 
+- ``build-essential`` for Linux / Visual Studio 2015 or Higher for ``node-gyp``
+
+- Python 2.7.11 or Python 3.4 (or both) for ``node-gyp``
+
+- Git (Optional)
+
+After all dependencies are installed, Clone this repository
+
+```armasm
+
+git clone https://github.com/owo-dev-team/owo-whats-this.git
+
+cd owo-whats-this```
+
+Then Install all of the dependencies
+```armasm
+
+npm install --save```
