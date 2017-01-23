@@ -27,6 +27,5 @@ cd owo-whats-this
 
 Then Install all of the dependencies
 ```armasm
-
 npm install --save
 ```
