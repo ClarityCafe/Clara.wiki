@@ -23,7 +23,7 @@ After all dependencies are installed, Clone this repository
 git clone https://github.com/owo-dev-team/owo-whats-this.git
 
 cd owo-whats-this```
-
+<br/>
 
 
 Then Install all of the dependencies
