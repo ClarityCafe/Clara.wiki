@@ -21,11 +21,14 @@ You would need the following for the bot to work properly:
 After all dependencies are installed, Clone this repository
 
 ```armasm
-
 git clone https://github.com/owo-dev-team/owo-whats-this.git
 
 cd owo-whats-this
 ```
+**NOTE** :  Master Branch Cannot be run. Checkout ``refactor`` by entering ``git checkout refactor``.
+
+Or Go to Releases and Download the last known good revision.
+
 
 Then Install all of the dependencies
 ```armasm
