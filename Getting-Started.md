@@ -57,6 +57,7 @@ then put it inside your ``src`` folder
 
 now test your bot using
 ```bash
-node ./src/bot --harmony```
+node ./src/bot --harmony
+```
 
 You may run into trouble in some commands, because they are Work in Progress and are not meant to be used for Production yet.
