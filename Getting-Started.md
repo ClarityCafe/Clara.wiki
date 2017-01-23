@@ -16,6 +16,8 @@ You would need the following for the bot to work properly:
 
 - Git (Optional)
 
+- PM2 or NodeMon
+
 After all dependencies are installed, Clone this repository
 
 ```armasm
@@ -28,4 +30,9 @@ cd owo-whats-this
 Then Install all of the dependencies
 ```armasm
 npm install --save
+```
+
+Then install PM2 /NodeMon 
+```armasm
+npm -g install pm2
 ```
