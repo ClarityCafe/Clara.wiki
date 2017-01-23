@@ -53,3 +53,5 @@ Then create your ``config.json`` with the following format:
 	"ibKey": ""
 }
 ```
+then put it inside your ``src`` folder 
+
