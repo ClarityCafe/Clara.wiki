@@ -100,7 +100,7 @@ exports.ping = {
 `ctx` stands for 'context'
 
 This object is a standard JavaScript object with 5 properties.
-- `msg`: [[Eris Message Object]](https://abal.moe/Eris/docs/Message) - Standard Eris message object.
+- `msg`: [Eris Message Object](https://abal.moe/Eris/docs/Message) - Standard Eris message object.
 - `args`: [Array] - Contains every word that the user entered after the command. If the user did not have anything, will just be empty.
 - `cmd`: [String] - The name of the command used. Passed in case it is needed for some reason.
 - `suffix`: [String] - All the words in `args` but joined together in one string with spaces.
