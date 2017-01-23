@@ -60,4 +60,4 @@ now test your bot using
 node ./src/bot --harmony
 ```
 
-You may run into trouble in some commands, because they are Work in Progress and are not meant to be used for Production yet.
+You may run into trouble in some commands, because they are Work in Progress and are not meant to be used for Production yet. Do not worry about the failing commands, they are skipped on Initialization
