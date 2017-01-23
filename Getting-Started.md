@@ -41,3 +41,15 @@ Then install PM2 /NodeMon
 ```armasm
 npm -g install pm2
 ```
+
+Then create your ``config.json`` with the following format: 
+```json
+{
+	"token": "",
+	"ownerID": "",
+	"mainPrefix": "?",
+	"osuApiKey": "",
+	"owoKey": "",
+	"ibKey": ""
+}
+```
