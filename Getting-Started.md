@@ -10,7 +10,7 @@ You would need the following for the bot to work properly:
 
 - [Node Version Manager (if Linux)](https://nvm.sh)
 
-- ``build-essential`` for Linux / Visual Studio 2015 or Higher for Windows (needed by ``node-gyp``)
+- ``build-essential`` for Linux / Visual Studio 2015 or Higher with C++ Tools and Build Tools Installed for Windows (needed by ``node-gyp``)
 
 - Python 2.7.11 or Python 3.4 (or both) for ``node-gyp``
 
@@ -21,15 +21,10 @@ You would need the following for the bot to work properly:
 After all dependencies are installed, Clone this repository
 
 ```armasm
-git clone https://github.com/owo-dev-team/owo-whats-this.git
+git clone https://github.com/awau/Clara.git
 
-cd owo-whats-this
+cd Clara
 ```
-**NOTE** :  Master Branch Cannot be run. Checkout ``refactor`` by entering ``git checkout refactor``.
-
-Or Go to Releases and Download the last known good revision.
-
-
 
 
 Then Install all of the dependencies
@@ -37,20 +32,37 @@ Then Install all of the dependencies
 npm install --save
 ```
 
-Then install PM2 /NodeMon 
+Then install PM2 /NodeMon (for this, we install pm2)
 ```armasm
 npm -g install pm2
 ```
 
 Then create your ``config.json`` with the following format: 
+(NOTE:Don't include the "comment_xy" fields).
 ```json
 {
-	"token": "",
-	"ownerID": "",
-	"mainPrefix": "?",
-	"osuApiKey": "",
-	"owoKey": "",
-	"ibKey": ""
+  "_comment_debug": "Boolean. True if Debug Stack is needed for Errors. False if simplified is only needed",
+  "debug": true,
+
+  "_comment_ibKey": "ibsearch key, used by ibsearch",
+  "ibKey": "",
+
+  "_comment_mainPrefix": "Main Prefix",
+  "mainPrefix": "?",
+
+  "_comment_osuApiKey": "API key for osu!Related Requests",
+  "osuApiKey": "",
+  
+  "_comment_ownerID": "your own ID. Needed if you need exclusive access",
+  "ownerID": "",
+  "_comment_maxShards" : "sets the bots maximum shards(default 1)",
+  "maxShards": 1,
+
+  "_comment_ytSearchKey": "Key to use youtube search in music.",
+  "ytSearchKey": "",
+
+  "_comment_token": "your Bot token",
+  "token": ""
 }
 ```
 then put it inside your ``src`` folder 
