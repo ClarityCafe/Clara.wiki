@@ -26,12 +26,7 @@ At the top of the command file, have a multi-line comment with the command file 
  */
 ```
 
-Next, define all the modules used in the whole command file, as well as any variables that are going to be used in the commands that don't need/cant be put directly in the functions. Make sure to always include `bluebird` as `Promise` as this is used in all commands for async and is faster than standard ES6 Promises.
-
-```js
-const Promise = require('bluebird');
-... 
-```
+Next, define all the modules used in the whole command file, as well as any variables that are going to be used in the commands that don't need/cant be put directly in the functions. 
 
 After that comes `exports.commands` which is an array used to define the commands to expose to the command loader.
 
@@ -76,7 +71,6 @@ In the end, the whole code (for this example) should look like this.
  * Contributed by Capuccino, Ovyerus.
  */
 
-const Promise = require('bluebird');
 
 exports.commands = [
     'ping'
