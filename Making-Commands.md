@@ -8,7 +8,7 @@ Folder Structure goes like this
 /commands/command/package.json
 ```
 
-Refer to [the Example Command](https://github.com/owo-dev-team/owo-whats-this/tree/refactor/example/sample_command) on the proper way to do it.
+Refer to [the Example Command](https://github.com/owo-dev-team/owo-whats-this/tree/master/example/sample_command) on the proper way to do it.
 
 # Creating Commands
 
