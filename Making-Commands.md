@@ -2,10 +2,10 @@ The Command System in this bot is modular, or in this case, we split them in the
 
 Folder Structure goes like this
 
-```armasm
-/commands/command
-/commands/command/commandFile.js
-/commands/command/package.json
+```
+/commands/commandName/
+    |--commandName.js
+    `--package.json
 ```
 
 Refer to [the Example Command](https://github.com/owo-dev-team/owo-whats-this/tree/master/example/sample_command) on the proper way to do it.
