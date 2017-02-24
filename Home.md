@@ -1,9 +1,9 @@
-Welcome to the owo-whats-this wiki!
+Welcome to the Clara's wiki!
 
 This would guide you about how the bot works and some other things
 
 
-Don't forget to Donate on [Patreon](https://www.patreon.com/capuccino) To keep Nodetori(owo-whats-this official Public Bot) Running! 
+ Also you may donate on [Patreon](https://www.patreon.com/capuccino) to help us keep everything running!
 
 #### Table of Contents : 
 - [Getting Started](https://github.com/owo-dev-team/owo-whats-this/wiki/Getting-Started)
