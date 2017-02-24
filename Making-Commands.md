@@ -46,7 +46,7 @@ They must go under `exports` with their desired name, eg. `exports.ping`
 - `usage`: **Optional** [String] - Shows arguments to pass to the command. `<argument>` designates a required argument. `[argument]` designates an optional argument. Make sure to reject the Promise if the argument(s) are required and not all required arguments are given.
 - `main`: **Required** [Function] - The main function for the command. Is given two arguments, `bot` and `ctx`. More about the `ctx` object is [below](#ctx-object). Must return a Promise, otherwise the bot will crash when it runs the command.
 
-If you reject the Promise with the error in an array, it will not send an error message to the channel. Can be used when catching send message errors, or if you wish to have your own message instead of the default one.
+If you reject the Promise with the error, it will not send an error message to the channel. Can be used when catching send message errors, or if you wish to have your own message instead of the default one.
 
 ```js
 exports.ping = {
@@ -62,7 +62,7 @@ exports.ping = {
 }
 ```
 
-In the end, the whole code (for this example) should look like this.
+Finally, the whole code (for this example) should look like this.
 
 ```js
 /*
@@ -83,7 +83,7 @@ exports.ping = {
         return new Promise((resolve, reject) => {
             ctx.msg.channel.createMessage('Pong!').then(m => {
                 m.edit(`Pong! \`${m.timestamp - ctx.msg.timestamp}ms\``).then(() => resolve).catch(reject);
-            }).catch(err => reject([err]));
+            }).catch(reject);
         });
     }
 }
