@@ -12,7 +12,7 @@ Refer to [the Example Command](https://github.com/owo-dev-team/owo-whats-this/tr
 
 # Creating Commands
 
-This will use the [ping](../../src/commands/ping/ping.js) command for examples.
+This will use the [ping](../../src/commands/ping/ping.js) command for example.
 
 Commands *need* a `package.json` to validate them, otherwise the command loader will skip over them in the init process.
 
