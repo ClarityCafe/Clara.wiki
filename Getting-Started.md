@@ -65,7 +65,7 @@ Then create your ``config.json`` with the following format:
   "token": ""
 }
 ```
-then put it inside your ``src`` folder 
+then put it inside your ``src`` folder (However, the config can be detected as long as it is inside the same folder the core files is in, no need to keep the original directory structure)
 
 now test your bot using
 ```bash
