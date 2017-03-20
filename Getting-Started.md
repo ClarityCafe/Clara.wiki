@@ -6,7 +6,7 @@ You would need the following for the bot to work properly:
 
 - imagemagick
 
-- Node v6.9.4 LTS or Above 
+- Node v6.10.0 LTS or Above 
 
 - [Node Version Manager (if Linux)](https://nvm.sh)
 
