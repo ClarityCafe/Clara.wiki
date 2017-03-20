@@ -4,8 +4,8 @@ Folder Structure goes like this
 
 ```
 /commands/commandName/
-    |--commandName.js
-    `--package.json
+    |__commandName.js
+    |__package.json
 ```
 
 Refer to [the Example Command](https://github.com/owo-dev-team/owo-whats-this/tree/master/example/sample_command) on the proper way to do it.
