@@ -10,7 +10,7 @@ You would need the following for the bot to work properly:
 
 - [Node Version Manager (if Linux)](https://nvm.sh)
 
-- ``build-essential`` for Linux / Visual Studio 2015 or Higher with C++ Tools and Build Tools Installed for Windows (needed by ``node-gyp``)
+- ``build-essential`` for Linux / Visual Studio 2015/2017 or Higher with C++ Tools and Build Tools Installed for Windows (needed by ``node-gyp``)
 
 - Python 2.7.11 or Python 3.4 (or both) for ``node-gyp``
 
