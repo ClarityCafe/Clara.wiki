@@ -18,6 +18,8 @@ You would need the following for the bot to work properly:
 
 - PM2 or NodeMon
 
+- RethinkDB 
+
 After all dependencies are installed, Clone this repository
 
 ```armasm
