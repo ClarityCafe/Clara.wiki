@@ -2,6 +2,12 @@
 
 Self-Hosting this bot is fairly easy. All you need is a decent connection and a good CPU and Memory to handle requests.
 
+We would recommend :  
+- a really decent connection.
+- at least a dual-core Processor. 1.5-2+ GHz should fit well. However for VPSes, a single core would suffice.
+- at least 1GB RAM.
+- 10GB of Free Disk space.
+
 You would need the following for the bot to work properly:
 
 - imagemagick
@@ -20,13 +26,21 @@ You would need the following for the bot to work properly:
 
 - RethinkDB 
 
+### Running the bot (Git Way)
+
 After all dependencies are installed, Clone this repository
 
 ```armasm
 git clone https://github.com/awau/Clara.git
 
 cd Clara
+
 ```
+
+### Running the bot (From Releases)
+
+Grab from the Releases page for the latest version and extract it wherever you like
+
 
 
 Then Install all of the dependencies
@@ -73,5 +87,4 @@ now test your bot using
 ```bash
 node ./src/bot --harmony
 ```
-
-You may run into trouble in some commands, because they are Work in Progress and are not meant to be used for Production yet. Do not worry about the failing commands, they are skipped on Initialization
+If you encounter some issues, do hti us up in the Discord Support server or open up a new Support ticket.
