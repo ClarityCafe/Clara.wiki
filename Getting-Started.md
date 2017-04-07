@@ -36,7 +36,9 @@ git clone https://github.com/awau/Clara.git
 and head over to the ``src`` folder
 ```armasm
 cd Clara 
-cd src```
+cd src
+
+```
 
 
 ### Running the bot (From Releases)
