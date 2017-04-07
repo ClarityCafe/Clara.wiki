@@ -32,18 +32,21 @@ After all dependencies are installed, Clone this repository
 
 ```armasm
 git clone https://github.com/awau/Clara.git
-
-cd Clara
-
 ```
+and head over to the ``src`` folder
+```armasm
+cd Clara 
+cd src```
+
 
 ### Running the bot (From Releases)
 
 Grab from the Releases page for the latest version and extract it wherever you like
 
 
+### Installing Node.js dependencies
 
-Then Install all of the dependencies
+Install all of the dependencies using
 ```armasm
 npm install --save
 ```
