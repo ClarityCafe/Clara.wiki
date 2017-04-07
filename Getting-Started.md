@@ -92,4 +92,4 @@ now test your bot using
 ```bash
 node ./src/bot --harmony
 ```
-If you encounter some issues, do hit us up in the Discord Support server or open up a new Support ticket.
+If you encounter some issues, do hit us up in the Discord Support server or open up a new Github Issue ticket.
