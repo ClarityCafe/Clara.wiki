@@ -54,7 +54,7 @@ exports.ping = {
     longDesc: "Ping the bot and check it's latency.",
     main: (bot, ctx) => {
         return new Promise((resolve, reject) => {
-            ctx.msg.channel.createMessage('Pong!').then(m => {
+            ctx.channel.createMessage('Pong!').then(m => {
                 m.edit(`Pong! \`${m.timestamp - ctx.msg.timestamp}ms\``).then(() => resolve).catch(reject);
             }).catch(reject);
         });
@@ -81,7 +81,7 @@ exports.ping = {
     longDesc: "Ping the bot and check it's latency.",
     main: (bot, ctx) => {
         return new Promise((resolve, reject) => {
-            ctx.msg.channel.createMessage('Pong!').then(m => {
+            ctx.channel.createMessage('Pong!').then(m => {
                 m.edit(`Pong! \`${m.timestamp - ctx.msg.timestamp}ms\``).then(() => resolve).catch(reject);
             }).catch(reject);
         });
@@ -91,10 +91,10 @@ exports.ping = {
 
 # CTX Object
 
-`ctx` stands for 'context'
+`ctx` stands for 'context'. It is a [Eris Message Object](https://abal.moe/Eris/docs/Message) with 4 custom functions.
 
-This object is a standard JavaScript object with 5 properties.
-- `msg`: [Eris Message Object](https://abal.moe/Eris/docs/Message) - Standard Eris message object.
+This object is a standard JavaScript object with 4 properties.
+
 - `args`: [Array] - Contains every word that the user entered after the command. If the user did not have anything, will just be empty.
 - `cmd`: [String] - The name of the command used. Passed in case it is needed for some reason.
 - `suffix`: [String] - All the words in `args` but joined together in one string with spaces.
