@@ -260,7 +260,7 @@ after that, we run the bot!
 
 **The non-PM2 way :** ``node ./src/bot``
 
-**The PM2 way :** ``pm2 start -n appname ./src/pm2.json`
+**The PM2 way :** ``pm2 start -n appname ./src/pm2.json``
 
 
 ## Self-Hosting (the Hoster way)
