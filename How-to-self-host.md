@@ -92,7 +92,9 @@ npm i -g pm2
 ```
 _Note: The ``-g`` argument installs a package globally. useful if your package has a CLI Interface._
 
-#### Making your configurationOf course, the bot would error out because you don't have the configuration but have no fear, each copy of Clara includes a ``config.json.example`` file which includes all of the entries tat you need to make a bot run
+#### Making your configuration
+
+Of course, the bot would error out because you don't have the configuration but have no fear, each copy of Clara includes a ``config.json.example`` file which includes all of the entries tat you need to make a bot run
 
 (NOTE:Don't include the "comment_xy" fields).
 
