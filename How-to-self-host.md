@@ -263,7 +263,7 @@ after that, we run the bot!
 **The PM2 way :** ``pm2 start -n appname ./src/pm2.json`
 
 
-#### But dad, I want a much more better way!
+## Self-Hosting (the Hoster way)
 
 Oh, if you feel your PC is too shit or your net would hit ratelimits by just using this, you can use a hoster
 
