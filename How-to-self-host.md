@@ -2,6 +2,12 @@ Don't want our public instance! Don't worry, the folks at ClaraDev would help yo
 
 ## Self-Hosting (your local PC way)
 
+### First Things first
+
+You need a Discord Application so the bot can ineract on Discord, you can make a app interface on Discord [here](https://discordapp.com/developers).
+
+After that, you need to prepare your computer for selfhosting.
+
 We would recommend :  
 - a really decent connection.
 - at least a dual-core Processor. 1.5-2+ GHz should fit well. However for VPSes, a single core would suffice.
@@ -120,6 +126,42 @@ npm i -g pm2
 ```
 _Note: The ``-g`` argument installs a package globally. useful if your package has a CLI Interface._
 
+#### Making your configuration
+
+Of course, the bot would error out because you don't have the configuration but have no fear, each copy of Clara includes a ``config.json.example`` file which includes all of the entries tat you need to make a bot run
+
+(NOTE:Don't include the "comment_xy" fields).
+
+```json
+{
+  "_comment_debug": "Boolean. True if Debug Stack is needed for Errors. False if simplified is only needed",
+  "debug": true,
+
+  "_comment_ibKey": "ibsearch key, used by ibsearch",
+  "ibKey": "",
+
+  "_comment_mainPrefix": "Main Prefix",
+  "mainPrefix": "?",
+
+  "_comment_osuApiKey": "API key for osu!Related Requests",
+  "osuApiKey": "",
+  
+  "_comment_ownerID": "your own ID. Needed if you need exclusive access",
+  "ownerID": "",
+  "_comment_maxShards" : "sets the bots maximum shards(default 1)",
+  "maxShards": 1,
+
+  "_comment_ytSearchKey": "Key to use youtube search in music.",
+  "ytSearchKey": "",
+
+  "_comment_token": "your Bot token",
+  "token": ""
+}
+```
+Of course, you need to save it as JSON so grab your favorite text editor, and Save it as ``config.json`` (without the ``.example``)
+
+then put it inside your ``src`` folder (However, the config can be detected as long as it is inside the same folder the core files is in, no need to keep the original directory structure)
+
 after that, we run the bot!
 
 **The non-PM2 way :** ``node ./src/bot``
@@ -147,6 +189,42 @@ We would use PM2 for this instance.
 npm i -g pm2
 ```
 _Note: The ``-g`` argument installs a package globally. useful if your package has a CLI Interface._
+
+#### Making your configuration
+
+Of course, the bot would error out because you don't have the configuration but have no fear, each copy of Clara includes a ``config.json.example`` file which includes all of the entries tat you need to make a bot run
+
+(NOTE:Don't include the "comment_xy" fields).
+
+```json
+{
+  "_comment_debug": "Boolean. True if Debug Stack is needed for Errors. False if simplified is only needed",
+  "debug": true,
+
+  "_comment_ibKey": "ibsearch key, used by ibsearch",
+  "ibKey": "",
+
+  "_comment_mainPrefix": "Main Prefix",
+  "mainPrefix": "?",
+
+  "_comment_osuApiKey": "API key for osu!Related Requests",
+  "osuApiKey": "",
+  
+  "_comment_ownerID": "your own ID. Needed if you need exclusive access",
+  "ownerID": "",
+  "_comment_maxShards" : "sets the bots maximum shards(default 1)",
+  "maxShards": 1,
+
+  "_comment_ytSearchKey": "Key to use youtube search in music.",
+  "ytSearchKey": "",
+
+  "_comment_token": "your Bot token",
+  "token": ""
+}
+```
+Of course, you need to save it as JSON so grab your favorite text editor, and Save it as ``config.json`` (without the ``.example``)
+
+then put it inside your ``src`` folder (However, the config can be detected as long as it is inside the same folder the core files is in, no need to keep the original directory structure)
 
 after that, we run the bot!
 
