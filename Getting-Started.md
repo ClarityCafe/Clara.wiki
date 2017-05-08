@@ -1,3 +1,5 @@
+## Self-Hosting
+
 You can find the tutorial on self-hosting [here](https://github.com/awau/Clara/wiki/How-to-self-host).
 
 ## Public Bot
