@@ -64,12 +64,6 @@ npm i -g pm2
 ```
 _Note: The ``-g`` argument installs a package globally. useful if your package has a CLI Interface._
 
-after that, we run the bot!
-
-**The non-PM2 way :** ``node ./src/bot``
-
-**The PM2 way :** ``pm2 start -n appname ./src/pm2.json``
-
 - **via Git**
 
 Git clone the repository on wherever you like it to be
@@ -132,7 +126,7 @@ after that, we run the bot!
 
 **The non-PM2 way :** ``node ./src/bot``
 
-**The PM2 way :** ``pm2 start -n appname ./src/pm2.json`
+**The PM2 way :** ``pm2 start -n appname ./src/pm2.json``
 
 
 
