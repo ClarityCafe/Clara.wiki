@@ -9,3 +9,5 @@ This would guide you about how the bot works and some other things
 - [Getting Started](https://github.com/owo-dev-team/owo-whats-this/wiki/Getting-Started)
 
 - [Making Commands](https://github.com/owo-dev-team/owo-whats-this/wiki/Making-Commands)
+
+- [Clara's Architecture overview](https://github.com/ClaraIO/Clara/wiki/Architecture-overview)
