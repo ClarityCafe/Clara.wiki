@@ -20,9 +20,9 @@ At the top of the command file, have a multi-line comment with the command file 
 
 ```js
 /*
- * ping.js - Simple command used to check ping time.
- * 
- * Contributed by Capuccino and Ovyerus.
+ * @file Simple command used to check ping time.
+ * @author Capuccino
+ * @author Ovyerus
  */
 ```
 
