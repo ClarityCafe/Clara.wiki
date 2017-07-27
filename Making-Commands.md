@@ -19,7 +19,7 @@ Commands *need* a `package.json` to validate them, otherwise the command loader 
 At the top of the command file, have a multi-line comment with the command file name and a short description of the file on the top line, followed by an empty line and then the contributor(s) of the command.
 
 ```js
-/*
+/**
  * @file Simple command used to check ping time.
  * @author Capuccino
  * @author Ovyerus
