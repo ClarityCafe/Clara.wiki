@@ -1,5 +1,13 @@
 Clara is based of the idea of modularization, that is, no command module or a specific extension is hardcoded to be dependent to the main bot code and can be decoupled and repurposed for other means. A perfect example of that is the Logger class.
 
+### A TL;DR (if you don't want to read all of it)
+
+Clara, by design, has bot-agnostic modules and can be redistributed as a seperate NPM package.
+
+An example of this is [Project Sagiri](https://github.com/ClaraIO/Sagiri)
+
+It is also capable of reloading, turning off, loading commands without turning the bot itself off.
+
 ### Commands
 
 Commands is the most focused part of Clara's systems. Every command can be hot reloaded, unloaded and loaded without regression to the bot core and each command object is isolated to each other.
