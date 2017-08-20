@@ -1,4 +1,4 @@
-Don't want our public instance! Don't worry, the folks at ClaraDev would help you how to get ~~through your crippling depression~~ a instance of this bot up and running on your own PC or a Hoster.
+Don't want our public instance? Don't worry, the folks at ClaraDev would help you how to get ~~through your crippling depression~~ a instance of this bot up and running on your own PC or a Hoster.
 
 ## Self-Hosting (your local PC way)
 
