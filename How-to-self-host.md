@@ -37,7 +37,7 @@ You should see some fields which you need to fill, though most of them aren't th
 - #### ``YOUTUBE_TOKEN`` (Mandatory)
     - This is required for Music as it would allow you to interact with the Youtube API. Grab your key from the [Google Developers' Console](https://console.developers.google.com).
 
-- #### ``SAUCENAO_TOKEN`` (Mandatory)
+- #### ``SAUCENAO_TOKEN`` (Optional)
     -  Required if you wanna use the Saucenao service for finding sources of Anime illustrations. Simply go to their [page](https://saucenao.com) and go to account, make an account, and grab your key from the api section.
 
 - #### ``GAME_NAME`` (Optional)
