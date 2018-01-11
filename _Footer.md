@@ -1,1 +1,1 @@
-nya
+Support us by donating to Capuccino's [Patreon](https://patreon.com/capuccino)
