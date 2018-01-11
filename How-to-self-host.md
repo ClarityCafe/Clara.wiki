@@ -1,276 +1,137 @@
-Don't want our public instance? Don't worry, the folks at ClaraDev would help you how to get ~~through your crippling depression~~ a instance of this bot up and running on your own PC or a Hoster.
-
-## Self-Hosting (your local PC way)
-
-### First Things first
-
-You need a Discord Application so the bot can ineract on Discord, you can make a app interface on Discord [here](https://discordapp.com/developers).
-
-After that, you need to prepare your computer for selfhosting.
-
-We would recommend :  
-- a really decent connection.
-- at least a dual-core Processor. 1.5-2+ GHz should fit well. However for VPSes, a single core would suffice.
-- at least 1GB RAM.
-- 10GB of Free Disk space.
-
-You would need the following for the bot to work properly:
-
-- imagemagick
-
-- Node v6.10.0 LTS or Above 
-
-- [Node Version Manager (if Linux)](https://nvm.sh)
-
-- ``build-essential`` for Linux / Visual Studio 2015/2017 or Higher with C++ Tools and Build Tools Installed for Windows (needed by ``node-gyp``)
-
-- Python 2.7.11 or Python 3.4 (or both) for ``node-gyp``
-
-- Git (Optional)
-
-- PM2 or NodeMon
-
-- RethinkDB 
+We have a lot of options on running your own version of Clara for your own server.
 
 
-### Installing dependencies:
+> **Note**: Options marked with "^" means they are in beta and haven't been tested thoroughly. But they do work.
+> Trust me.
 
-####  For windows:
-You can grab the dependencies on the following websites:
+# Deploying via Heroku 
 
-- [Node.js](https://nodejs.org)
-- [Python](https://python.org)
-- [Visual Studio (yes, you need this)](https://visualstudio.com)
-- [Git](https://git-scm.com)
+<a href="https://heroku.com/deploy?template=https://github.com/ClarityMoe/Clara/tree/0.4.x" target="blank">
+  <img src="https://www.herokucdn.com/deploy/button.svg" alt="Deploy">
+</a>
 
-after getting what we need, we can now proceed getting the bot source
+This is the most laziest way and the easiest way to deploy Clara. Just click on the button above to get your copy of Clara without breaking a sweat. This one deploys from the ``0.4.x`` branch and has been tested properly.This deployment option is already setup and has the required dependencies for running this bot.
 
-- **Via Releases**
-head over to the [Clara Releases](https://github.com/awau/Clara/releases) and pick your version. Usually you would pick the latest release but if you like living on the edge, the beta releases are there for you.
+You should encounter a screen like this (if you signed up for Heroku already)
 
-After getting the source via a ZIP or TAR, extract it to whatever you want it to be then cd through your folder, and run npm install:
+![image](https://user-images.githubusercontent.com/14976516/34828116-6cd4dae6-f717-11e7-962f-6bbde221d047.png)
 
-```bash
-cd yourfolder
-npm i --save
-```
+You should see some fields which you need to fill, though most of them aren't that mandatory.
 
-After Node.js has finally finished, we need to grab a watchdog, a watchdog is a a task manager for your backend apps.
 
-We would use PM2 for this instance.
+> **Note:** You do not need to fill in those aren't marked as Required. The bot can simply work without them.
 
-```bash
-npm i -g pm2
-```
-_Note: The ``-g`` argument installs a package globally. useful if your package has a CLI Interface._
+### The parameters:
 
-- **via Git**
+-  #### ``BOT_OWNER_ID`` (Mandatory)
+    - This is your User ID, which you can get via enabling Developer Mode, right clicking onto yourself, and clicking "Copy ID". This is required for you as this would let you gain access to admin-only commands.
 
-Git clone the repository on wherever you like it to be
+- #### ``DISCORD_TOKEN`` (Mandatory)
+    - This is your application's token. You can get this by making a new Discord [Application](https://discordapp.com/developers/applications/me) and creating a bot user.
+- #### ``DEFAULT_PREFIX`` (Mandatory)
+    - This is your Bot's Prefix. Avoid adding quotes of some sort.
+- #### ``INSTANCES`` (Optional)
+    -  How many instances of the bot do you want to run. Defaults to 1 if undefined.
+- #### ``ENABLE_PROMISE_WARNS`` (Optional)
+    -  Only enable this if you wanna find out what kind of cryptic Promise logs you want to get. Useful for bug testers and developers.
+- #### ``YOUTUBE_TOKEN`` (Mandatory)
+    - This is required for Music as it would allow you to interact with the Youtube API. Grab your key from the [Google Developers' Console](https://console.developers.google.com).
 
-```bash
-git clone https://github.com/awau/Clara
-```
-then grab your dependencies as usual
+- #### ``SAUCENAO_TOKEN`` (Mandatory)
+    -  Required if you wanna use the Saucenao service for finding sources of Anime illustrations. Simply go to their [page](https://saucenao.com) and go to account, make an account, and grab your key from the api section.
 
-```bash
-npm i --save
-```
+- #### ``GAME_NAME`` (Optional)
+    -  The game name you want your bot to display.
+- #### ``GAME_URL`` (Optional)
+    -  The game URL for your bot's playing status (if you wanna promote your channel or just want to plain mess around with the cool Streaming status)
+- #### ``IB_TOKEN`` (Optional)
+    - Required for ibsearch command. 
+- #### ``OSU_API_TOKEN`` (Optional)
+    - Required for checking osu!related stuff. The bot will automatically unload any osu!related commands if this is not found.
+- #### ``DEBUG`` (Optional)
+    - If you want to find out what goes inside. useful if you're gonna help us debug Clara.
+- #### ``REDIS_URL`` (Automatically made by Heroku)
+    - the database URL for connecting to the bot. Heroku has this covered for you. But for OpenShift deployments, you have to parse your Redis Database URLs.
 
-After Node.js has finally finished, we need to grab a watchdog, a watchdog is a a task manager for your backend apps.
 
-We would use PM2 for this instance.
 
-```bash
-npm i -g pm2
-```
-_Note: The ``-g`` argument installs a package globally. useful if your package has a CLI Interface._
+# Deploying via OpenShift^
 
-#### Making your configuration
+> **Note**: Music does not work in OpenShift. We have contacted RedHat to mitigate this underlying issue.
 
-Of course, the bot would error out because you don't have the configuration but have no fear, each copy of Clara includes a ``config.json.example`` file which includes all of the entries tat you need to make a bot run
 
-(NOTE:Don't include the "comment_xy" fields).
+If you have a [OpenShift.com](https://openshift.com) account and want to try Clara. We provide a Docker image for you.
 
-```json
-{
-  "_comment_debug": "Boolean. True if Debug Stack is needed for Errors. False if simplified is only needed",
-  "debug": true,
+> **Note:** DO NOT USE the S2I Images and just follow the instructions here! Current S2I Images does not support the current Clara version.
 
-  "_comment_ibKey": "ibsearch key, used by ibsearch",
-  "ibKey": "",
+- First deploy a Persistent or an Ephemeral image of Redis on your project. Setup a password if necessary.
 
-  "_comment_mainPrefix": "Main Prefix",
-  "mainPrefix": "?",
+- Then go to the Project where you have deployed your Redis instance.
 
-  "_comment_osuApiKey": "API key for osu!Related Requests",
-  "osuApiKey": "",
+- Go to Resources > Config Maps and make a config map using the config layout from this [Tutorial](https://github.com/ClarityMoe/Clara/wiki/How-to-self-host#the-parameters).
+
+- Go back to overview, Click on Deploy and image, and tick image name.
+   - We provide two Clara Images, respectively:
+       -  ``chinodesuuu/clara:ubuntu`` for the stable Clara.
+       -  ``chinodesuuu/clara:ubuntu-nightly`` for the Nightly Clara.
+
+- Deploy, and apply your config map via going back to Resources > Config Maps and selecting your config maps and clicking "add to application".
+
+
+# Localhost
+
+If you don't want either of this three, you can run your own Clara locally.
+
+## What you'll need
+
+ For windows : 
+   -  Visual Studio Build Tools 
+   -  [Python](https://python.org)
+   -  ffmpeg
+   -  [Node.js](https://nodejs.org) 
+   -  [Git](https://git-scm.com)
+
+ For Linux distributions : 
+   - GCC
+   - ``build-essential``
+   - ffmpeg
+   - [Node.js](https://nodejs.org)
+   - [Python](https://python.org)
+
+ You can find most of these in your distribution.
+
+## Setting up
   
-  "_comment_ownerID": "your own ID. Needed if you need exclusive access",
-  "ownerID": "",
-  "_comment_maxShards" : "sets the bots maximum shards(default 1)",
-  "maxShards": 1,
+  - First, Clone this repository:
+     ```bash
+       $ git clone https://github.com/ClarityMoe/Clara.git
+      ````
+  - Then, Go to your repository in the command line
+     ```bash
+       $ cd Clara
+      ```
+  - Finally, run NPM Install.
+     ```bash
+       $ npm i --save
+      ```
 
-  "_comment_ytSearchKey": "Key to use youtube search in music.",
-  "ytSearchKey": "",
-
-  "_comment_token": "your Bot token",
-  "token": ""
-}
-```
-Of course, you need to save it as JSON so grab your favorite text editor, and Save it as ``config.json`` (without the ``.example``)
-
-then put it inside your ``src`` folder (However, the config can be detected as long as it is inside the same folder the core files is in, no need to keep the original directory structure)
-
-after that, we run the bot!
-
-**The non-PM2 way :** ``node ./src/bot``
-
-**The PM2 way :** ``pm2 start -n appname ./src/pm2.json``
-
-
-
-
-#### For Linux
-
-yes, if you're  hackerman and if you feel ~~Windblows~~ Windows is too moe for this app, you can use Linux to operate it.
-
-Of course, depending on distro, you have all of the other dependencies installed, mostly Python and GCC but if you want to make sure, check if you have ``build-essential``, if no, grab it using your favourite package manager. Do not also forget to install ``ffmpeg`` since you need it for music.
-
-- **Via Releases**
-head over to the [Clara Releases](https://github.com/awau/Clara/releases) and pick your version. Usually you would pick the latest release but if you like living on the edge, the beta releases are there for you.
-
-After getting the source via a ZIP or TAR, extract it to whatever you want it to be then cd through your folder, and run npm install:
-
-```bash
-cd yourfolder
-npm i --save
-```
-
-After Node.js has finally finished, we need to grab a watchdog, a watchdog is a a task manager for your backend apps.
-
-We would use PM2 for this instance.
-
-```bash
-npm i -g pm2
-```
-_Note: The ``-g`` argument installs a package globally. useful if your package has a CLI Interface._
-
-#### Making your configuration
-
-Of course, the bot would error out because you don't have the configuration but have no fear, each copy of Clara includes a ``config.json.example`` file which includes all of the entries tat you need to make a bot run
-
-(NOTE:Don't include the "comment_xy" fields).
-
-```json
-{
-  "_comment_debug": "Boolean. True if Debug Stack is needed for Errors. False if simplified is only needed",
-  "debug": true,
-
-  "_comment_ibKey": "ibsearch key, used by ibsearch",
-  "ibKey": "",
-
-  "_comment_mainPrefix": "Main Prefix",
-  "mainPrefix": "?",
-
-  "_comment_osuApiKey": "API key for osu!Related Requests",
-  "osuApiKey": "",
+## Running the bot
+ 
+  - PM2
   
-  "_comment_ownerID": "your own ID. Needed if you need exclusive access",
-  "ownerID": "",
-  "_comment_maxShards" : "sets the bots maximum shards(default 1)",
-  "maxShards": 1,
+    - First, install pm2 globally via npm
+     ```bash
+      $ npm i -g pm2
+      ```
+    -   Then copy ``config.json.example`` as ``config.json``. the following parameter names are almost identical as used in the [Config parameters](https://github.com/ClarityMoe/Clara/wiki/How-to-self-host#the-parameters).
+    -   Start the bot
+       ```bash
+        $ cd Clara/src
+        $ pm2 start ./pm2.json
+       ```
 
-  "_comment_ytSearchKey": "Key to use youtube search in music.",
-  "ytSearchKey": "",
+Reminder Clara can also run without PM2, so if you're using another monitoring service, it won't cause any conflicts to Clara.
 
-  "_comment_token": "your Bot token",
-  "token": ""
-}
-```
-Of course, you need to save it as JSON so grab your favorite text editor, and Save it as ``config.json`` (without the ``.example``)
 
-then put it inside your ``src`` folder (However, the config can be detected as long as it is inside the same folder the core files is in, no need to keep the original directory structure)
-
-after that, we run the bot!
-
-**The non-PM2 way :** ``node ./src/bot``
-
-**The PM2 way :** ``pm2 start -n appname ./src/pm2.json``
-
-- **via Git**
-
-Git clone the repository on wherever you like it to be
-
-```bash
-git clone https://github.com/awau/Clara
-```
-then grab your dependencies as usual
-
-```bash
-npm i --save
-```
-
-After Node.js has finally finished, we need to grab a watchdog, a watchdog is a a task manager for your backend apps.
-
-We would use PM2 for this instance.
-
-```bash
-npm i -g pm2
-```
-_Note: The ``-g`` argument installs a package globally. useful if your package has a CLI Interface._
-
-#### Making your configuration
-
-Of course, the bot would error out because you don't have the configuration but have no fear, each copy of Clara includes a ``config.json.example`` file which includes all of the entries tat you need to make a bot run
-
-(NOTE:Don't include the "comment_xy" fields).
-
-```json
-{
-  "_comment_debug": "Boolean. True if Debug Stack is needed for Errors. False if simplified is only needed",
-  "debug": true,
-
-  "_comment_ibKey": "ibsearch key, used by ibsearch",
-  "ibKey": "",
-
-  "_comment_mainPrefix": "Main Prefix",
-  "mainPrefix": "?",
-
-  "_comment_osuApiKey": "API key for osu!Related Requests",
-  "osuApiKey": "",
+Here are the options in running Clara! if you need any more assistance, You can contact at <helpdesk@maidcafe.me>
   
-  "_comment_ownerID": "your own ID. Needed if you need exclusive access",
-  "ownerID": "",
-  "_comment_maxShards" : "sets the bots maximum shards(default 1)",
-  "maxShards": 1,
-
-  "_comment_ytSearchKey": "Key to use youtube search in music.",
-  "ytSearchKey": "",
-
-  "_comment_token": "your Bot token",
-  "token": ""
-}
-```
-Of course, you need to save it as JSON so grab your favorite text editor, and Save it as ``config.json`` (without the ``.example``)
-
-then put it inside your ``src`` folder (However, the config can be detected as long as it is inside the same folder the core files is in, no need to keep the original directory structure)
-
-after that, we run the bot!
-
-**The non-PM2 way :** ``node ./src/bot``
-
-**The PM2 way :** ``pm2 start -n appname ./src/pm2.json``
-
-
-## Self-Hosting (the Hoster way)
-
-Oh, if you feel your PC is too shit or your net would hit ratelimits by just using this, you can use a hoster
-
-Typically, the most used hosters are [DigitalOcean](https://m.do.co/c/a86af52e86e9) , [Microsoft Azure](https://azure.microsoft.com) or Scaleway. Most of them offer Windows or Linux Servers. 
-
-_peppynote: if you picked DigitalOcean from the links below, you're in luck because the link includes a 10$ referral link, so basically you're supporting our hosting efforts and also you get free monies._ 
-
-
-
-
