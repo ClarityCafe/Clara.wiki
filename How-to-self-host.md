@@ -10,7 +10,7 @@ We have a lot of options on running your own version of Clara for your own serve
   <img src="https://www.herokucdn.com/deploy/button.svg" alt="Deploy">
 </a>
 
-This is the most laziest way and the easiest way to deploy Clara. Just click on the button above to get your copy of Clara without breaking a sweat. This one deploys from the ``0.4.x`` branch and has been tested properly.This deployment option is already setup and has the required dependencies for running this bot.
+This is the most laziest way and the easiest way to deploy Clara. Just click on the button above to get your copy of Clara without breaking a sweat. This one deploys from the ``0.4.x`` branch and has been tested properly. This deployment option is already setup and has the required dependencies for running this bot.
 
 You should encounter a screen like this (if you signed up for Heroku already)
 
