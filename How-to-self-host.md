@@ -81,7 +81,7 @@ If you have a [OpenShift.com](https://openshift.com) account and want to try Cla
 
 # Localhost
 
-If you don't want either of this three, you can run your own Clara locally.
+If you don't want either of this two, you can run your own Clara locally.
 
 ## What you'll need
 
