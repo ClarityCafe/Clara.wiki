@@ -133,5 +133,5 @@ If you don't want either of this three, you can run your own Clara locally.
 Reminder Clara can also run without PM2, so if you're using another monitoring service, it won't cause any conflicts to Clara.
 
 
-Here are the options in running Clara! if you need any more assistance, You can contact at <helpdesk@maidcafe.me>
+Here are the options in running Clara! if you need any more assistance, You can contact at <helpdesk@maidcafe.me> or go to our [Discord Server](https://discord.gg/YrrHxCS)
   
