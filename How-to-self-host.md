@@ -56,9 +56,9 @@ You should see some fields which you need to fill, though most of them aren't th
 - #### ``NASA_KEY`` (Optional)
     - This is for getting some cool Astronomy pic of the day from NASA. Get an API key [here](https://api.nasa.gov/index.html#apply-for-an-api-key)
 
-# Deploying via OpenShift^
+# Deploying via OpenShift Online^
 
-> **Note**: Music does not work in OpenShift. We have contacted RedHat to mitigate this underlying issue.
+> **Note**: Music does not work in OpenShift Online since the service is not designed to maintain UDP connections.
 
 
 If you have a [OpenShift.com](https://openshift.com) account and want to try Clara. We provide a Docker image for you.
