@@ -53,7 +53,8 @@ You should see some fields which you need to fill, though most of them aren't th
 - #### ``REDIS_URL`` (Automatically made by Heroku)
     - the database URL for connecting to the bot. Heroku has this covered for you. But for OpenShift deployments, you have to parse your Redis Database URLs.
 
-
+- #### ``NASA_KEY`` (Optional)
+    - This is for getting some cool Astronomy pic of the day from NASA. Get an API key [here](https://api.nasa.gov/index.html#apply-for-an-api-key)
 
 # Deploying via OpenShift^
 
