@@ -98,6 +98,7 @@ If you don't want either of this two, you can run your own Clara locally.
    - ffmpeg
    - [Node.js](https://nodejs.org)
    - [Python](https://python.org)
+   - [Git](https://git-scm.com)
 
  You can find most of these in your distribution.
 
