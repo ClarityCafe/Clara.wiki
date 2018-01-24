@@ -91,6 +91,7 @@ If you don't want either of this two, you can run your own Clara locally.
    -  ffmpeg
    -  [Node.js](https://nodejs.org) 
    -  [Git](https://git-scm.com)
+   -  A [Redis](https://redis.io/) server of some sort
 
  For Linux distributions : 
    - GCC
@@ -99,6 +100,7 @@ If you don't want either of this two, you can run your own Clara locally.
    - [Node.js](https://nodejs.org)
    - [Python](https://python.org)
    - [Git](https://git-scm.com)
+   -  A [Redis](https://redis.io/) server of some sort
 
  You can find most of these in your distribution.
 
