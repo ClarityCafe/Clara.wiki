@@ -71,7 +71,7 @@ If you have a [OpenShift.com](https://openshift.com) account and want to try Cla
 
 - Go to Resources > Config Maps and make a config map using the config layout from this [Tutorial](https://github.com/ClarityMoe/Clara/wiki/How-to-self-host#the-parameters).
 
-- Go back to overview, Click on Deploy and image, and tick image name.
+- Go back to overview, Click on Deploy and image, and check image name.
    - We provide two Clara Images, respectively:
        -  ``chinodesuuu/clara:ubuntu`` for the stable Clara.
        -  ``chinodesuuu/clara:ubuntu-nightly`` for the Nightly Clara.
