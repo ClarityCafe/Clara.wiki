@@ -73,8 +73,8 @@ If you have a [OpenShift.com](https://openshift.com) account and want to try Cla
 
 - Go back to overview, Click on Deploy and image, and check image name.
    - We provide two Clara Images, respectively:
-       -  ``claritymoe/clara:ubuntu`` for the stable Clara.
-       -  ``claritymoe/clara:ubuntu-nightly`` for the Nightly Clara.
+       -  ``claritymoe/clara:latest`` or ``claritymoe/clara:<alpine | ubuntu>`` for the stable Clara.
+       -  ``claritymoe/clara:ubuntu-nightly`` or ``claritymoe/clara:<alpine | ubuntu>-nightly`` for the Nightly Clara.
 
 - Deploy, and apply your config map via going back to Resources > Config Maps and selecting your config maps and clicking "add to application".
 
