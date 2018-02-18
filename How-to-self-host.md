@@ -6,7 +6,7 @@ We have a lot of options on running your own version of Clara for your own serve
 
 # Deploying via Heroku 
 
-<a href="https://heroku.com/deploy?template=https://github.com/ClarityMoe/Clara/tree/0.4.x" target="blank">
+<a href="https://heroku.com/deploy?template=https://github.com/ClarityMoe/Clara/tree/release" target="blank">
   <img src="https://www.herokucdn.com/deploy/button.svg" alt="Deploy">
 </a>
 
