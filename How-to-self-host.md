@@ -78,6 +78,24 @@ If you have a [OpenShift.com](https://openshift.com) account and want to try Cla
 
 - Deploy, and apply your config map via going back to Resources > Config Maps and selecting your config maps and clicking "add to application".
 
+# Deploying via Kubernetes
+
+- First Create a Pod using ``redis:latest``.
+
+- Go to Create Resource, and pull a Clara image.
+
+   - We provide two Clara Images, respectively:
+       -  ``claritymoe/clara:latest`` or ``claritymoe/clara:<alpine | ubuntu>`` for the stable Clara.
+       -  ``claritymoe/clara:ubuntu-nightly`` or ``claritymoe/clara:<alpine | ubuntu>-nightly`` for the Nightly Clara
+
+- Apply Environment variables. Use the [Config Parameters](https://github.com/ClarityMoe/Clara/wiki/How-to-self-host#the-parameters) specified above.
+
+- Then click on Deploy.
+
+
+However, if you don't feel like doing this manually, we provide [Manifests](https://github.com/ClarityMoe/Clara-Dockerfile/tree/master/kubernetes) that automatically makes the pods specified.
+
+
 
 # Localhost
 
