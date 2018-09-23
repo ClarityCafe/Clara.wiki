@@ -73,8 +73,8 @@ If you have a [OpenShift.com](https://openshift.com) account and want to try Cla
 
 - Go back to overview, Click on Deploy and image, and check image name.
    - We provide two Clara Images, respectively:
-       -  ``claritymoe/clara:latest`` or ``claritymoe/clara:<alpine | ubuntu>`` for the stable Clara.
-       -  ``claritymoe/clara:ubuntu-nightly`` or ``claritymoe/clara:<alpine | ubuntu>-nightly`` for the Nightly Clara.
+       -  ``claritymoe/clara:latest`` for the stable Clara.
+       -  ``claritymoe/clara:nightly``for the Nightly Clara.
 
 - Deploy, and apply your config map via going back to Resources > Config Maps and selecting your config maps and clicking "add to application".
 
@@ -85,8 +85,8 @@ If you have a [OpenShift.com](https://openshift.com) account and want to try Cla
 - Go to Create Resource, and pull a Clara image.
 
    - We provide two Clara Images, respectively:
-       -  ``claritymoe/clara:latest`` or ``claritymoe/clara:<alpine | ubuntu>`` for the stable Clara.
-       -  ``claritymoe/clara:ubuntu-nightly`` or ``claritymoe/clara:<alpine | ubuntu>-nightly`` for the Nightly Clara
+       -  ``claritymoe/clara:latest`` for the stable Clara.
+       -  ``claritymoe/clara:nightly``for the Nightly Clara.
 
 - Apply Environment variables. Use the [Config Parameters](https://github.com/ClarityMoe/Clara/wiki/How-to-self-host#the-parameters) specified above.
 
