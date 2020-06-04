@@ -9,3 +9,7 @@ If you hate the long configuration, have no fear, the bot is also hosted publicl
 
 
 If you encounter some issues, do hit us up in the Discord Support server or open up a new Github Issue ticket.
+
+## Managed Service
+
+If none of this works for you, we provide a managed service starting from 659 USD per month for your server. If you want to get a quote, please contact [Ayane Satomi](mailto:chinodesuuu@gmail.com) for a quote.
