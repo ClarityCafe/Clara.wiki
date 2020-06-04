@@ -12,4 +12,4 @@ If you encounter some issues, do hit us up in the Discord Support server or open
 
 ## Managed Service
 
-If none of this works for you, we provide a managed service starting from 659 USD per month for your server. If you want to get a quote, please contact [Ayane Satomi](mailto:chinodesuuu@gmail.com) for a quote.
+If none of this works for you, we provide a managed bot starting from 659 USD per month for your Discord server with a guranteed 99.95% SLA. If you want to get a quote, please contact [Ayane Satomi](mailto:chinodesuuu@gmail.com) for a quote.
